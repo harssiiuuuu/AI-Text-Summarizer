@@ -1,0 +1,10 @@
+torch
+transformers
+fastapi
+uvicorn
+jinja2
+pandas
+datasets
+sentencepiece
+accelerate
+safetensors
